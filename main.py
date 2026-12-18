@@ -1,7 +1,7 @@
-# a = 'hello' 
-# b = 1234
-# c = 10.5
-# d = True
+a = 'hello' 
+b = 12345
+c = 10.5
+d = True
 
 # print(d)
 
